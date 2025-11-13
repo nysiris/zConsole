@@ -1,0 +1,85 @@
+{
+  "name": "zconsole-ux",
+  "version": "2.0.0",
+  "description": "Production-ready browser console enhancement library with advanced logging, visualizations, and animations",
+  "main": "dist/zconsole.js",
+  "module": "dist/zconsole.esm.js",
+  "types": "dist/zconsole.d.ts",
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build && npm run addjs",
+    "build:types": "tsc --declaration --emitDeclarationOnly --outDir dist",
+    "test": "vitest",
+    "test:ui": "vitest --ui",
+    "test:coverage": "vitest --coverage",
+    "lint": "eslint src/**/*.ts",
+    "lint:fix": "eslint src/**/*.ts --fix",
+    "format": "prettier --write \"src/**/*.ts\"",
+    "type-check": "tsc --noEmit",
+    "docs": "typedoc --out docs src",
+    "prepublishOnly": "npm run build && npm test",
+    "addjs": "ts-add-js-extension --dir=dist"
+  },
+  "keywords": [
+    "console",
+    "logging",
+    "charts",
+    "visualization",
+    "animation",
+    "diagram",
+    "developer-tools",
+    "debugging",
+    "browser",
+    "typescript",
+    "ascii-art",
+    "progress-bar",
+    "spinner",
+    "table",
+    "tree"
+  ],
+  "author": "Nysiris Team <contribute@nysiris.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nysiris/zConsole.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nysiris/zConsole/issues"
+  },
+  "homepage": "https://github.com/nysiris/zConsole#readme",
+  "devDependencies": {
+    "@rollup/plugin-typescript": "^11.1.5",
+    "@types/node": "^20.10.0",
+    "@typescript-eslint/eslint-plugin": "^6.13.0",
+    "@typescript-eslint/parser": "^6.13.0",
+    "@vitest/ui": "^1.0.0",
+    "eslint": "^8.54.0",
+    "eslint-config-prettier": "^9.0.0",
+    "eslint-plugin-prettier": "^5.0.1",
+    "prettier": "^3.1.0",
+    "rollup": "^4.6.0",
+    "rollup-plugin-dts": "^6.1.0",
+    "tslib": "^2.6.2",
+    "typedoc": "^0.25.4",
+    "typescript": "^5.3.2",
+    "vite": "^5.0.0",
+    "vitest": "^1.0.0",
+    "ts-add-js-extension": "^1.6.6"
+  },
+  "peerDependencies": {},
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "browserslist": [
+    "last 2 Chrome versions",
+    "last 2 Firefox versions",
+    "last 2 Safari versions",
+    "last 2 Edge versions"
+  ]
+}
